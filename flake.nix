@@ -31,7 +31,6 @@
         };
 
       zennotesVersion = "2.3.0";
-      zennotesRev = "ba98a6d2";
 
       appFor = pkg: {
         type = "app";
@@ -47,10 +46,10 @@
         let
           pkgs = pkgsFor system;
           zennotesSrc = pkgs.fetchFromGitHub {
-            owner = "ZenNotes";
+            owner = "ptdewey";
             repo = "zennotes";
-            rev = zennotesRev;
-            hash = "sha256-N2qioSecrs9qOqLNto/7GayqPVWpAyeSxyab/LRECYM=";
+            rev = "2360c5a";
+            hash = "sha256-D3qvjyVLx+XeeTQm6msTk4wSoORRZWNRB3rj4oSYGyw=";
           };
           callZenNotes =
             target:
